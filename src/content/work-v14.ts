@@ -12,6 +12,7 @@
 // 12/11 (Mike): Kalliopi Taxidou added (performance marketing + online store redesign).
 // 25/11 (Mike): θamõn is live again, after μάιμέτσοβο.
 // 26/11 (Mike): θamõn and Στυλ cafe are shown as names in their own type (`wordmark`); Ma Belle uses its real lettering as a logo file.
+// 01/12 (Mike): θamõn now uses its official logo file (/clients/thamon.png) instead of the wordmark.
 // 26/11 (Mike): no «winter» in the Στυλ copy (that is our internal angle, not how the café is described).
 // 08/10 (Mike): services per case confirmed; Meta/Google/TikTok and Pixel/CAPI are implied by Performance Marketing, never listed.
 import type { Lang } from "@/content/site-v14";
@@ -393,9 +394,8 @@ export const caseStudies: CaseStudy[] = [
     published: true,
     url: "https://www.thamon.gr",
     domain: "thamon.gr",
-    // the logo is custom thin, tall condensed lettering in grey-green #505848 (thamon.gr); Sofia Sans Extra Condensed
-    // at its thinnest is the closest free face that also has the Greek θ. Site text is Manrope.
-    wordmark: { text: "θamõn", font: "'Sofia Sans Extra Condensed', sans-serif", weight: 100, tracking: "0.06em", scale: 1.35 },
+    // 01/12/2026 (Mike): the official θamõn logo file replaces the font-set wordmark
+    logos: [{ src: "/clients/thamon.png", alt: "θamõn", ratio: 1.752 }],
     theme: { bg: "#f1ede4", fg: "#2f342d", logo: "#505848", accent: "#505848" },
     en: {
       client: "θamõn",
