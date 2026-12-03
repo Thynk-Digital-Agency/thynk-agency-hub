@@ -164,9 +164,8 @@
   .t16-pillar-h h3 { font-size: 21px; }
 }
 
-/* client cards (home): 3-up on desktop, swipe on phones */
+/* client cards (home): the three home brands, 3-up on desktop, stacked on phones (no swipe, 03/12/2026) */
 .t16-cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
-.t16-cards > li:nth-child(n + 4) { display: none; }
 .t16-card { display: block; text-decoration: none; color: var(--t16-ink); perspective: 900px; height: 100%; }
 .t16-card-in {
   height: 100%; box-sizing: border-box; background: #fff; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 10px;
@@ -181,17 +180,12 @@
 .t16-card-meta { font-size: 15px; color: var(--t16-mute); transform: translateZ(16px); }
 .t16-card:focus-visible { outline: none; }
 .t16-card:focus-visible .t16-card-in { outline: 3px solid var(--t16-lake); outline-offset: 3px; }
-.t16-swipe { display: none; margin: 0; font-size: 13px; color: var(--t16-mute); }
 @media (max-width: 720px) {
-  .t16-cards { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 12px; margin: 0 -20px; padding: 0 20px 6px; scrollbar-width: none; }
-  .t16-cards::-webkit-scrollbar { display: none; }
-  .t16-cards > li { flex: none; width: 260px; scroll-snap-align: start; }
-  .t16-cards > li:nth-child(n + 4) { display: block; }
+  .t16-cards { grid-template-columns: 1fr; gap: 12px; }
   .t16-card-in { padding: 20px; min-height: 0; gap: 8px; }
   .t16-card-logo { height: 110px; flex: none; }
   .t16-card strong { font-size: 17px; }
   .t16-card-meta { font-size: 14px; }
-  .t16-swipe { display: block; }
 }
 
 /* steps */

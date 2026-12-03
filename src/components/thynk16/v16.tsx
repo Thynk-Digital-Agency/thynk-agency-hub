@@ -317,14 +317,23 @@ function TalkSection() {
   );
 }
 
-/** clients as cards: a 3-up grid on desktop, a swipe row of all on phones */
+/**
+ * The three brands shown on the home page (03/12/2026, Mike): Manager of the Year, Imperator, θamõn, in this order.
+ * Same three on phones, stacked one under the other (no swipe row). The rest live on /work.
+ */
+const HOME_CLIENTS = ["manager-of-the-year", "imperator-winery", "thamon"];
+const homeCases = HOME_CLIENTS.map((slug) => publishedCases.find((c) => c.slug === slug)).filter(
+  (c): c is (typeof publishedCases)[number] => Boolean(c),
+);
+
+/** clients as cards: the three home brands, 3-up on desktop, stacked on phones */
 function ClientCards() {
   const { t, lang } = useV16();
   const tilt = useTilt();
   return (
     <>
       <ul className="t16-cards" aria-label={t.home.clientsTitle}>
-        {publishedCases.map((cs) => {
+        {homeCases.map((cs) => {
           const x = caseText(cs, lang);
           const logo = cs.logos?.[0];
           return (
@@ -342,7 +351,6 @@ function ClientCards() {
           );
         })}
       </ul>
-      <p className="t16-swipe" aria-hidden="true">{t.home.swipe}</p>
     </>
   );
 }
