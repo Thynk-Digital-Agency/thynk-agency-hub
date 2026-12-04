@@ -63,8 +63,8 @@ export function orgSchema(lang: Lang) {
     telephone: company.phone.replace(/\s+/g, ""),
     foundingDate: "2026",
     founder: [
-      { "@type": "Person", name: el ? "Δημήτρης Χρυσοχόου" : "Dimitris Chrysochoou" },
-      { "@type": "Person", name: el ? "Μιχαήλ Μπούμπας" : "Michael Boumpas" },
+      { "@type": "Person", name: el ? "Δημήτρης Χρυσοχόου" : "Dimitris Chrysochoou", jobTitle: "Co-founder · Head of AI & Automation" },
+      { "@type": "Person", name: el ? "Μιχαήλ Μπούμπας" : "Michael Boumpas", jobTitle: "Co-founder · Head of Marketing" },
     ],
     address: {
       "@type": "PostalAddress",

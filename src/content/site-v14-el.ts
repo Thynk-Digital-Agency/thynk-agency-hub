@@ -446,8 +446,8 @@ export const el: Copy = {
   },
   aboutPage: {
     founders: [
-      { initials: "ΔΧ", name: "Δημήτρης Χρυσοχόου", role: "Co-founder · AI & Automation Lead", photo: "/team/dimitris-chrysochoou.webp", linkedin: "https://www.linkedin.com/in/dimitris-chrysochoou/" },
-      { initials: "ΜΜ", name: "Μιχαήλ Μπούμπας", role: "Co-founder · Marketing & Growth Lead", photo: "/team/michael-boumpas.webp", linkedin: "https://www.linkedin.com/in/michael-boumpas/" },
+      { initials: "ΔΧ", name: "Δημήτρης Χρυσοχόου", role: "Co-founder · Head of AI & Automation", photo: "/team/dimitris-chrysochoou.webp", linkedin: "https://www.linkedin.com/in/dimitris-chrysochoou/" },
+      { initials: "ΜΜ", name: "Μιχαήλ Μπούμπας", role: "Co-founder · Head of Marketing", photo: "/team/michael-boumpas.webp", linkedin: "https://www.linkedin.com/in/michael-boumpas/" },
       { initials: "RL", name: "Romanna Lobach", role: "Creative Director", photo: "/team/romanna-lobach-v2.webp", linkedin: "https://www.linkedin.com/in/romanna-lobach-56627393/" },
     ],
     teamLabel: "Η ομάδα",

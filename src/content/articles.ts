@@ -33,8 +33,8 @@ export type Article = {
 export const authors: Record<AuthorId, { name: Record<Lang, string>; role: string; photo: string }> = {
   // 27/11/2026, Mike: articles are signed by the company, no people on them.
   thynk: { name: { el: "Thynk Digital Agency", en: "Thynk Digital Agency" }, role: "", photo: "/favicon.svg" },
-  dimitris: { name: { el: "Δημήτρης Χρυσοχόου", en: "Dimitris Chrysochoou" }, role: "Co-founder · AI & Automation Lead", photo: "/team/dimitris-chrysochoou.webp" },
-  michael: { name: { el: "Μιχαήλ Μπούμπας", en: "Michael Boumpas" }, role: "Co-founder · Marketing & Growth Lead", photo: "/team/michael-boumpas.webp" },
+  dimitris: { name: { el: "Δημήτρης Χρυσοχόου", en: "Dimitris Chrysochoou" }, role: "Co-founder · Head of AI & Automation", photo: "/team/dimitris-chrysochoou.webp" },
+  michael: { name: { el: "Μιχαήλ Μπούμπας", en: "Michael Boumpas" }, role: "Co-founder · Head of Marketing", photo: "/team/michael-boumpas.webp" },
   romanna: { name: { el: "Romanna Lobach", en: "Romanna Lobach" }, role: "Creative Director", photo: "/team/romanna-lobach-v2.webp" },
 };
 
