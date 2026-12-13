@@ -179,46 +179,44 @@ export const caseStudies: CaseStudy[] = [
     },
   },
   {
-    // 12/11/2026 (Mike): added as a Thynk collaboration. Scope (Mike, 12/11): the strategy behind the marketing (incl.
-    // content direction), advertising and the new website. NOT ours: shooting, editing, social media management (other people) (design + UX; hosting/platform stay with WEBST).
-    slug: "kalliopi-taxidou",
+    slug: "thamon",
     status: "ongoing",
     since: "2026",
+    // 09/10 (Mike): off the site until the engagement was final · 25/11 (Mike): back on the site
     published: true,
-    url: "https://www.kalliopitaxidou.com",
-    domain: "kalliopitaxidou.com",
-    // the label's own palette: warm stone ground, black ink (sampled from kalliopitaxidou.com)
-    theme: { bg: "#e8e4dd", fg: "#141414", logo: "#141414", accent: "#6b5a44" },
-    logos: [
-      { src: "/clients/kalliopi-taxidou.png", alt: "Kalliopi Taxidou", ratio: 1.032 },
-    ],
+    url: "https://www.thamon.gr",
+    domain: "thamon.gr",
+    // 01/12/2026 (Mike): the official θamõn logo file replaces the font-set wordmark
+    logos: [{ src: "/clients/thamon.png", alt: "θamõn", ratio: 1.752 }],
+    theme: { bg: "#f1ede4", fg: "#2f342d", logo: "#505848", accent: "#505848" },
     en: {
-      client: "Kalliopi Taxidou",
-      sector: "Fashion label & online store",
-      location: "Athens",
-      area: "Athens",
-      cardLine: "Strategy, advertising and a new website for a Greek designer label.",
-      tags: ["Strategy", "Performance Marketing", "Web Design"],
+      client: "θamõn",
+      sector: "Restaurant, Epirote cuisine",
+      location: "Ioannina",
+      area: "Ioannina",
+      cardLine: "Rooting a contemporary restaurant in the gastronomic tradition of Ioannina.",
+      // 26/11/2026 (Mike): no podcast for θamõn, so it is out of the tags and the text
+      tags: ["Strategy", "Brand Positioning", "Social Media Management", "Performance Marketing", "Content Creation"],
       context:
-        "Kalliopi Taxidou is an Athens fashion label with a contemporary take on Greek elegance: clothes made from natural materials, finished by hand and inspired by Greek cultural heritage, with an emblem drawn from Linear B. Alongside its collections it offers limited editions, made-to-order and custom-made pieces, all through its own online store.",
+        "θamõn is a restaurant in the heart of Ioannina that cooks the best local produce of Epirus, from farm to table, with cooking lessons, catering and private dining alongside it.",
       brief:
-        "A designer label that sells through its own store needs two things working together: ads that reach the right buyers, and a store that makes ordering effortless once they arrive.",
+        "Connect θamõn with the city it cooks for: make it the restaurant most closely tied to the traditional cuisine of Ioannina and to the authenticity of Epirus.",
       work:
-        "We set the strategy behind the label's marketing, including the direction for its content, and run its advertising, with campaigns optimised against sales in the online store. We are also designing its new website: more modern, faster and easier to order from.",
+        "We set the brand positioning and strategy, and run social media management, content creation and paid campaigns that tell the story of Epirote gastronomy through θamõn's kitchen.",
     },
     el: {
-      client: "Kalliopi Taxidou",
-      sector: "Brand μόδας & ηλεκτρονικό κατάστημα",
-      location: "Αθήνα",
-      area: "Αθήνα",
-      cardLine: "Στρατηγική, διαφήμιση και νέο website για ένα ελληνικό brand σχεδιάστριας.",
-      tags: ["Στρατηγική", "Performance Marketing", "Web Design"],
+      client: "θamõn",
+      sector: "Εστιατόριο, ηπειρώτικη κουζίνα",
+      location: "Ιωάννινα",
+      area: "Ιωάννινα",
+      cardLine: "Ένα σύγχρονο εστιατόριο με ρίζες στη γαστρονομική παράδοση των Ιωαννίνων.",
+      tags: ["Στρατηγική", "Brand Positioning", "Social Media Management", "Performance Marketing", "Content Creation"],
       context:
-        "Η Kalliopi Taxidou είναι brand μόδας από την Αθήνα με μια σύγχρονη εκδοχή της ελληνικής κομψότητας: ρούχα από φυσικά υλικά, με χειροποίητο φινίρισμα και έμπνευση από την ελληνική πολιτιστική κληρονομιά, με έμβλημα εμπνευσμένο από τη Γραμμική Β. Δίπλα στις συλλογές προσφέρει limited editions, κομμάτια κατά παραγγελία και custom made, όλα μέσα από το δικό της ηλεκτρονικό κατάστημα.",
+        "Το θamõn είναι εστιατόριο στην καρδιά των Ιωαννίνων που μαγειρεύει τα καλύτερα τοπικά προϊόντα της Ηπείρου, από το χωράφι στο τραπέζι, με μαθήματα μαγειρικής, catering και ιδιωτικά δείπνα.",
       brief:
-        "Ένα brand σχεδιάστριας που πουλά από το δικό του κατάστημα χρειάζεται δύο πράγματα να δουλεύουν μαζί: διαφήμιση που φτάνει στους σωστούς αγοραστές, και ένα κατάστημα που κάνει την παραγγελία εύκολη μόλις φτάσουν.",
+        "Το θamõn να συνδεθεί με την πόλη για την οποία μαγειρεύει: να γίνει το εστιατόριο που δένεται περισσότερο με την παραδοσιακή κουζίνα των Ιωαννίνων και την αυθεντικότητα της Ηπείρου.",
       work:
-        "Χαράζουμε τη στρατηγική πίσω από το marketing του brand, μαζί με την κατεύθυνση για το περιεχόμενό του, και τρέχουμε τη διαφήμισή του, με καμπάνιες που βελτιστοποιούνται με βάση τις πωλήσεις στο e-shop. Παράλληλα σχεδιάζουμε το νέο του website: πιο σύγχρονο, πιο γρήγορο και πιο εύκολο στην παραγγελία.",
+        "Χαράζουμε το brand positioning και τη στρατηγική, και κάνουμε social media management, content creation και διαφημιστικές καμπάνιες που αφηγούνται την ηπειρώτικη γαστρονομία μέσα από την κουζίνα του θamõn.",
     },
   },
   {
@@ -261,6 +259,48 @@ export const caseStudies: CaseStudy[] = [
       work:
         "Σχεδιάσαμε και κατασκευάσαμε το δίγλωσσο website, καταγράψαμε τα θεμέλια και τη φωνή του brand, και κάνουμε social media management, content creation και διαφημιστικές καμπάνιες.",
       deliverables: ["Δίγλωσσο website (EL/EN): σχεδιασμός & κατασκευή", "Θεμέλια & φωνή brand", "Social media management", "Content creation", "Διαφημιστικές καμπάνιες"],
+    },
+  },
+  {
+    slug: "mymetsovo",
+    status: "ongoing",
+    since: "2026",
+    published: true,
+    url: "https://mymetsovo.gr",
+    domain: "mymetsovo.gr",
+    theme: { bg: "#1c2266", fg: "#ffffff", logo: "#ffffff", accent: "#e4a853" },
+    logos: [
+      { src: "/clients/mymetsovo.png", alt: "μάιμέτσοβο", ratio: 4.776 },
+    ],
+    en: {
+      client: "μάιμέτσοβο",
+      sector: "Place branding & sustainable tourism",
+      location: "Metsovo, Epirus",
+      area: "Metsovo",
+      cardLine: "The digital guide to the highest village in Epirus.",
+      tags: ["Web Design", "Strategy", "Social Media Management", "Performance Marketing"],
+      context:
+        "μάιμέτσοβο is the digital guide to Metsovo, bringing stays, food, sights, the Anilio ski centre and activities together in one place for visitors.",
+      brief:
+        "Give a destination one coherent digital voice, so a visitor finds everything they need in one place and local businesses gain visibility.",
+      work:
+        "We designed and built the guide's website, set the destination's digital strategy, and run its social media management and paid campaigns, putting Metsovo in front of the travellers planning their next mountain escape.",
+      deliverables: ["Website: design & build", "Digital strategy", "Social media management", "Paid campaigns"],
+    },
+    el: {
+      client: "μάιμέτσοβο",
+      sector: "Place branding & βιώσιμος τουρισμός",
+      location: "Μέτσοβο, Ήπειρος",
+      area: "Μέτσοβο",
+      cardLine: "Ο ψηφιακός οδηγός για το ορεινότερο χωριό της Ηπείρου.",
+      tags: ["Web Design", "Στρατηγική", "Social Media Management", "Performance Marketing"],
+      context:
+        "Το μάιμέτσοβο είναι ο ψηφιακός οδηγός του Μετσόβου: διαμονή, φαγητό, αξιοθέατα, το χιονοδρομικό Ανηλίου και δραστηριότητες, όλα σε ένα σημείο.",
+      brief:
+        "Ένας προορισμός να αποκτήσει μία ενιαία ψηφιακή φωνή, ώστε ο επισκέπτης να βρίσκει ό,τι χρειάζεται σε ένα σημείο και οι τοπικές επιχειρήσεις να κερδίζουν προβολή.",
+      work:
+        "Σχεδιάσαμε και κατασκευάσαμε το website του οδηγού, χαράζουμε την ψηφιακή στρατηγική του προορισμού κάνουμε social media management και τρέχουμε τις διαφημιστικές καμπάνιες του, φέρνοντας το Μέτσοβο μπροστά στους ταξιδιώτες που σχεδιάζουν την επόμενη απόδρασή τους στο βουνό.",
+      deliverables: ["Website: σχεδιασμός & κατασκευή", "Ψηφιακή στρατηγική", "Social media management", "Διαφημιστικές καμπάνιες"],
     },
   },
   {
@@ -342,89 +382,6 @@ export const caseStudies: CaseStudy[] = [
         "Να φέρνει ποιοτικά leads και πωλήσεις, ξεκινώντας από τα πανεπιστημιακά μαθήματα του Academy, μετρώντας κάθε ευρώ στην πορεία.",
       work:
         "Χαράζουμε την ψηφιακή στρατηγική, κάνουμε social media management, τρέχουμε διαφημιστικές καμπάνιες και στήνουμε το tracking και τα δεδομένα πίσω τους, ώστε κάθε καμπάνια να βελτιστοποιείται με βάση leads και πωλήσεις, όχι clicks.",
-    },
-  },
-  {
-    slug: "mymetsovo",
-    status: "ongoing",
-    since: "2026",
-    published: true,
-    url: "https://mymetsovo.gr",
-    domain: "mymetsovo.gr",
-    theme: { bg: "#1c2266", fg: "#ffffff", logo: "#ffffff", accent: "#e4a853" },
-    logos: [
-      { src: "/clients/mymetsovo.png", alt: "μάιμέτσοβο", ratio: 4.776 },
-    ],
-    en: {
-      client: "μάιμέτσοβο",
-      sector: "Place branding & sustainable tourism",
-      location: "Metsovo, Epirus",
-      area: "Metsovo",
-      cardLine: "The digital guide to the highest village in Epirus.",
-      tags: ["Web Design", "Strategy", "Social Media Management", "Performance Marketing"],
-      context:
-        "μάιμέτσοβο is the digital guide to Metsovo, bringing stays, food, sights, the Anilio ski centre and activities together in one place for visitors.",
-      brief:
-        "Give a destination one coherent digital voice, so a visitor finds everything they need in one place and local businesses gain visibility.",
-      work:
-        "We designed and built the guide's website, set the destination's digital strategy, and run its social media management and paid campaigns, putting Metsovo in front of the travellers planning their next mountain escape.",
-      deliverables: ["Website: design & build", "Digital strategy", "Social media management", "Paid campaigns"],
-    },
-    el: {
-      client: "μάιμέτσοβο",
-      sector: "Place branding & βιώσιμος τουρισμός",
-      location: "Μέτσοβο, Ήπειρος",
-      area: "Μέτσοβο",
-      cardLine: "Ο ψηφιακός οδηγός για το ορεινότερο χωριό της Ηπείρου.",
-      tags: ["Web Design", "Στρατηγική", "Social Media Management", "Performance Marketing"],
-      context:
-        "Το μάιμέτσοβο είναι ο ψηφιακός οδηγός του Μετσόβου: διαμονή, φαγητό, αξιοθέατα, το χιονοδρομικό Ανηλίου και δραστηριότητες, όλα σε ένα σημείο.",
-      brief:
-        "Ένας προορισμός να αποκτήσει μία ενιαία ψηφιακή φωνή, ώστε ο επισκέπτης να βρίσκει ό,τι χρειάζεται σε ένα σημείο και οι τοπικές επιχειρήσεις να κερδίζουν προβολή.",
-      work:
-        "Σχεδιάσαμε και κατασκευάσαμε το website του οδηγού, χαράζουμε την ψηφιακή στρατηγική του προορισμού κάνουμε social media management και τρέχουμε τις διαφημιστικές καμπάνιες του, φέρνοντας το Μέτσοβο μπροστά στους ταξιδιώτες που σχεδιάζουν την επόμενη απόδρασή τους στο βουνό.",
-      deliverables: ["Website: σχεδιασμός & κατασκευή", "Ψηφιακή στρατηγική", "Social media management", "Διαφημιστικές καμπάνιες"],
-    },
-  },
-  {
-    slug: "thamon",
-    status: "ongoing",
-    since: "2026",
-    // 09/10 (Mike): off the site until the engagement was final · 25/11 (Mike): back on the site
-    published: true,
-    url: "https://www.thamon.gr",
-    domain: "thamon.gr",
-    // 01/12/2026 (Mike): the official θamõn logo file replaces the font-set wordmark
-    logos: [{ src: "/clients/thamon.png", alt: "θamõn", ratio: 1.752 }],
-    theme: { bg: "#f1ede4", fg: "#2f342d", logo: "#505848", accent: "#505848" },
-    en: {
-      client: "θamõn",
-      sector: "Restaurant, Epirote cuisine",
-      location: "Ioannina",
-      area: "Ioannina",
-      cardLine: "Rooting a contemporary restaurant in the gastronomic tradition of Ioannina.",
-      // 26/11/2026 (Mike): no podcast for θamõn, so it is out of the tags and the text
-      tags: ["Strategy", "Brand Positioning", "Social Media Management", "Performance Marketing", "Content Creation"],
-      context:
-        "θamõn is a restaurant in the heart of Ioannina that cooks the best local produce of Epirus, from farm to table, with cooking lessons, catering and private dining alongside it.",
-      brief:
-        "Connect θamõn with the city it cooks for: make it the restaurant most closely tied to the traditional cuisine of Ioannina and to the authenticity of Epirus.",
-      work:
-        "We set the brand positioning and strategy, and run social media management, content creation and paid campaigns that tell the story of Epirote gastronomy through θamõn's kitchen.",
-    },
-    el: {
-      client: "θamõn",
-      sector: "Εστιατόριο, ηπειρώτικη κουζίνα",
-      location: "Ιωάννινα",
-      area: "Ιωάννινα",
-      cardLine: "Ένα σύγχρονο εστιατόριο με ρίζες στη γαστρονομική παράδοση των Ιωαννίνων.",
-      tags: ["Στρατηγική", "Brand Positioning", "Social Media Management", "Performance Marketing", "Content Creation"],
-      context:
-        "Το θamõn είναι εστιατόριο στην καρδιά των Ιωαννίνων που μαγειρεύει τα καλύτερα τοπικά προϊόντα της Ηπείρου, από το χωράφι στο τραπέζι, με μαθήματα μαγειρικής, catering και ιδιωτικά δείπνα.",
-      brief:
-        "Το θamõn να συνδεθεί με την πόλη για την οποία μαγειρεύει: να γίνει το εστιατόριο που δένεται περισσότερο με την παραδοσιακή κουζίνα των Ιωαννίνων και την αυθεντικότητα της Ηπείρου.",
-      work:
-        "Χαράζουμε το brand positioning και τη στρατηγική, και κάνουμε social media management, content creation και διαφημιστικές καμπάνιες που αφηγούνται την ηπειρώτικη γαστρονομία μέσα από την κουζίνα του θamõn.",
     },
   },
   {
@@ -542,6 +499,49 @@ export const caseStudies: CaseStudy[] = [
         "Να φτάσουμε στις επιχειρήσεις της Ηπείρου που μπορούν να διαθέσουν ή να σερβίρουν τα προϊόντα, και να δώσουμε στην αντιπροσωπεία μια σταθερή, επαγγελματική παρουσία που αναγνωρίζουν.",
       work:
         "Τρέχουμε τα social media της, παράγουμε το περιεχόμενό της και τρέχουμε τη διαφήμισή της, όλα με στόχο νέες B2B συνεργασίες σε όλη την Ήπειρο.",
+    },
+  },
+  {
+    // 12/11/2026 (Mike): added as a Thynk collaboration. Scope (Mike, 12/11): the strategy behind the marketing (incl.
+    // content direction), advertising and the new website. NOT ours: shooting, editing, social media management (other people) (design + UX; hosting/platform stay with WEBST).
+    slug: "kalliopi-taxidou",
+    status: "ongoing",
+    since: "2026",
+    published: true,
+    url: "https://www.kalliopitaxidou.com",
+    domain: "kalliopitaxidou.com",
+    // the label's own palette: warm stone ground, black ink (sampled from kalliopitaxidou.com)
+    theme: { bg: "#e8e4dd", fg: "#141414", logo: "#141414", accent: "#6b5a44" },
+    logos: [
+      { src: "/clients/kalliopi-taxidou.png", alt: "Kalliopi Taxidou", ratio: 1.032 },
+    ],
+    en: {
+      client: "Kalliopi Taxidou",
+      sector: "Fashion label & online store",
+      location: "Athens",
+      area: "Athens",
+      cardLine: "Strategy, advertising and a new website for a Greek designer label.",
+      tags: ["Strategy", "Performance Marketing", "Web Design"],
+      context:
+        "Kalliopi Taxidou is an Athens fashion label with a contemporary take on Greek elegance: clothes made from natural materials, finished by hand and inspired by Greek cultural heritage, with an emblem drawn from Linear B. Alongside its collections it offers limited editions, made-to-order and custom-made pieces, all through its own online store.",
+      brief:
+        "A designer label that sells through its own store needs two things working together: ads that reach the right buyers, and a store that makes ordering effortless once they arrive.",
+      work:
+        "We set the strategy behind the label's marketing, including the direction for its content, and run its advertising, with campaigns optimised against sales in the online store. We are also designing its new website: more modern, faster and easier to order from.",
+    },
+    el: {
+      client: "Kalliopi Taxidou",
+      sector: "Brand μόδας & ηλεκτρονικό κατάστημα",
+      location: "Αθήνα",
+      area: "Αθήνα",
+      cardLine: "Στρατηγική, διαφήμιση και νέο website για ένα ελληνικό brand σχεδιάστριας.",
+      tags: ["Στρατηγική", "Performance Marketing", "Web Design"],
+      context:
+        "Η Kalliopi Taxidou είναι brand μόδας από την Αθήνα με μια σύγχρονη εκδοχή της ελληνικής κομψότητας: ρούχα από φυσικά υλικά, με χειροποίητο φινίρισμα και έμπνευση από την ελληνική πολιτιστική κληρονομιά, με έμβλημα εμπνευσμένο από τη Γραμμική Β. Δίπλα στις συλλογές προσφέρει limited editions, κομμάτια κατά παραγγελία και custom made, όλα μέσα από το δικό της ηλεκτρονικό κατάστημα.",
+      brief:
+        "Ένα brand σχεδιάστριας που πουλά από το δικό του κατάστημα χρειάζεται δύο πράγματα να δουλεύουν μαζί: διαφήμιση που φτάνει στους σωστούς αγοραστές, και ένα κατάστημα που κάνει την παραγγελία εύκολη μόλις φτάσουν.",
+      work:
+        "Χαράζουμε τη στρατηγική πίσω από το marketing του brand, μαζί με την κατεύθυνση για το περιεχόμενό του, και τρέχουμε τη διαφήμισή του, με καμπάνιες που βελτιστοποιούνται με βάση τις πωλήσεις στο e-shop. Παράλληλα σχεδιάζουμε το νέο του website: πιο σύγχρονο, πιο γρήγορο και πιο εύκολο στην παραγγελία.",
     },
   },
   {
