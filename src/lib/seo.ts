@@ -64,7 +64,7 @@ export function orgSchema(lang: Lang) {
     foundingDate: "2026",
     founder: [
       { "@type": "Person", name: el ? "Δημήτρης Χρυσοχόου" : "Dimitris Chrysochoou", jobTitle: "Co-founder · Head of AI & Automation" },
-      { "@type": "Person", name: el ? "Μιχαήλ Μπούμπας" : "Michael Boumpas", jobTitle: "Co-founder · Head of Marketing" },
+      { "@type": "Person", name: el ? "Μιχαήλ Μπούμπας" : "Michael Boumpas", jobTitle: "Co-founder · Head of Marketing & Operations" },
     ],
     address: {
       "@type": "PostalAddress",

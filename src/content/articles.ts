@@ -34,7 +34,7 @@ export const authors: Record<AuthorId, { name: Record<Lang, string>; role: strin
   // 27/11/2026, Mike: articles are signed by the company, no people on them.
   thynk: { name: { el: "Thynk Digital Agency", en: "Thynk Digital Agency" }, role: "", photo: "/favicon.svg" },
   dimitris: { name: { el: "Δημήτρης Χρυσοχόου", en: "Dimitris Chrysochoou" }, role: "Co-founder · Head of AI & Automation", photo: "/team/dimitris-chrysochoou.webp" },
-  michael: { name: { el: "Μιχαήλ Μπούμπας", en: "Michael Boumpas" }, role: "Co-founder · Head of Marketing", photo: "/team/michael-boumpas.webp" },
+  michael: { name: { el: "Μιχαήλ Μπούμπας", en: "Michael Boumpas" }, role: "Co-founder · Head of Marketing & Operations", photo: "/team/michael-boumpas.webp" },
   romanna: { name: { el: "Romanna Lobach", en: "Romanna Lobach" }, role: "Creative Director", photo: "/team/romanna-lobach-v2.webp" },
 };
 
