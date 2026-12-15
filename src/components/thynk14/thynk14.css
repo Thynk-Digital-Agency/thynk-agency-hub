@@ -2581,10 +2581,17 @@
   margin: 0;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: clamp(20px, 3vw, 44px);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(20px, 2.4vw, 36px);
   max-width: 1180px;
   margin-inline: auto;
+}
+/* four people (15/12/2026): 4 across on desktop, 2×2 on tablets (phones keep the 700px rule below) */
+@media (max-width: 1000px) and (min-width: 701px) {
+  .t14-team-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 760px;
+  }
 }
 .t14-team-sec .t14-lbl {
   align-items: center;

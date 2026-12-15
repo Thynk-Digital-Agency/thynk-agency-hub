@@ -534,6 +534,7 @@ export const v14AboutPage = {
     { initials: "DC", name: "Dimitris Chrysochoou", role: "Co-founder · Head of AI & Automation", photo: "/team/dimitris-chrysochoou.webp", linkedin: "https://www.linkedin.com/in/dimitris-chrysochoou/" },
     { initials: "MB", name: "Michael Boumpas", role: "Co-founder · Head of Marketing & Operations", photo: "/team/michael-boumpas.webp", linkedin: "https://www.linkedin.com/in/michael-boumpas/" },
     { initials: "RL", name: "Romanna Lobach", role: "Creative Director", photo: "/team/romanna-lobach-v2.webp", linkedin: "https://www.linkedin.com/in/romanna-lobach-56627393/" },
+    { initials: "EN", name: "Elina Ntetsika", role: "Account Manager", photo: "/team/elina-ntetsika.webp", linkedin: "https://www.linkedin.com/in/eleni-ntetsika/" },
   ],
   teamLabel: "The team",
   linkedinLabel: "LinkedIn",
