@@ -2586,12 +2586,36 @@
   max-width: 1180px;
   margin-inline: auto;
 }
-/* four people (15/12/2026): 4 across on desktop, 2×2 on tablets (phones keep the 700px rule below) */
-@media (max-width: 1000px) and (min-width: 701px) {
+/* five members (16/12/2026, Lefka joins): 5 across on wide screens, 2 per row below 1200px
+   with the odd last card centred (phones keep the 700px rule below) */
+@media (min-width: 1200px) {
+  .t14-team-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    max-width: 1320px;
+    gap: clamp(18px, 1.8vw, 28px);
+  }
+  .t14 .t14-person .t14-founder-name {
+    font-size: clamp(20px, 1.7vw, 26px);
+  }
+}
+@media (max-width: 1199px) and (min-width: 701px) {
   .t14-team-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     max-width: 760px;
   }
+  .t14-team-grid > .t14-person:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc(50% - clamp(10px, 1.2vw, 18px));
+  }
+}
+/* a member with no LinkedIn (Lefka) shows a short line instead of the button */
+.t14-person-note {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.4;
+  color: var(--ink);
+  opacity: 0.75;
 }
 .t14-team-sec .t14-lbl {
   align-items: center;
@@ -2699,6 +2723,9 @@
   .t14-person .t14-in svg {
     width: 14px;
     height: 14px;
+  }
+  .t14-person-note {
+    font-size: 12px;
   }
 }
 

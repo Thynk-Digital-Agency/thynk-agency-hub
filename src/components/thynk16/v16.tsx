@@ -704,9 +704,11 @@ export function About16() {
                 </div>
                 <strong>{f.name}</strong>
                 <span className="t16-role" lang="en">{f.role}</span>
+{"linkedin" in f && f.linkedin && (
                 <a className="t16-ghost sm" href={f.linkedin} target="_blank" rel="noopener noreferrer" aria-label={`${f.name} ${c.aboutPage.linkedinAria}`}>
                   LinkedIn <i aria-hidden="true">↗</i>
                 </a>
+                )}
               </li>
             ))}
           </ul>

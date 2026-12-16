@@ -535,6 +535,7 @@ export const v14AboutPage = {
     { initials: "MB", name: "Michael Boumpas", role: "Co-founder · Head of Marketing & Operations", photo: "/team/michael-boumpas.webp", linkedin: "https://www.linkedin.com/in/michael-boumpas/" },
     { initials: "RL", name: "Romanna Lobach", role: "Creative Director", photo: "/team/romanna-lobach-v2.webp", linkedin: "https://www.linkedin.com/in/romanna-lobach-56627393/" },
     { initials: "EN", name: "Elina Ntetsika", role: "Account Manager", photo: "/team/elina-ntetsika.webp", linkedin: "https://www.linkedin.com/in/eleni-ntetsika/" },
+    { initials: "L", name: "Lefka", role: "Lead Retriever", photo: "/team/lefka.webp", note: "Fetches leads. Mostly tennis balls, so far." },
   ],
   teamLabel: "The team",
   linkedinLabel: "LinkedIn",
