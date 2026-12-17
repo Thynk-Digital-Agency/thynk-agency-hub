@@ -450,6 +450,7 @@ export const el: Copy = {
       { initials: "ΜΜ", name: "Μιχαήλ Μπούμπας", role: "Co-founder · Head of Marketing & Operations", photo: "/team/michael-boumpas.webp", linkedin: "https://www.linkedin.com/in/michael-boumpas/" },
       { initials: "RL", name: "Romanna Lobach", role: "Creative Director", photo: "/team/romanna-lobach-v2.webp", linkedin: "https://www.linkedin.com/in/romanna-lobach-56627393/" },
       { initials: "ΕΝ", name: "Ελίνα Ντέτσικα", role: "Account Manager", photo: "/team/elina-ntetsika.webp", linkedin: "https://www.linkedin.com/in/eleni-ntetsika/" },
+      { initials: "ΝΤ", name: "Ναταλία Τάτση", role: "Graphic Designer", photo: "/team/natalia-tatsi.webp" },
       { initials: "Λ", name: "Λεύκα", role: "Lead Retriever", photo: "/team/lefka.webp", note: "Φέρνει leads. Προς το παρόν, κυρίως μπαλάκια." },
     ],
     teamLabel: "Η ομάδα",

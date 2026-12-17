@@ -2586,12 +2586,12 @@
   max-width: 1180px;
   margin-inline: auto;
 }
-/* five members (16/12/2026, Lefka joins): 5 across on wide screens, 2 per row below 1200px
-   with the odd last card centred (phones keep the 700px rule below) */
+/* six members (17/12/2026, Natalia joins; Lefka 16/12): 3 across on wide screens (two rows of three),
+   2 per row below 1200px, an odd last card centred (phones keep the 700px rule below) */
 @media (min-width: 1200px) {
   .t14-team-grid {
-    grid-template-columns: repeat(5, minmax(0, 1fr));
-    max-width: 1320px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    max-width: 1040px;
     gap: clamp(18px, 1.8vw, 28px);
   }
   .t14 .t14-person .t14-founder-name {
