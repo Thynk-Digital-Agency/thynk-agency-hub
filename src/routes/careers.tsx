@@ -9,8 +9,8 @@ export const Route = createFileRoute("/careers")({
     seoHead({
       path: "/careers",
       lang: "en",
-      title: "Careers · Thynk Digital Agency",
-      description: "Work with Thynk Digital Agency in Ioannina, Greece. We accept applications in performance marketing, social media, design, video editing, web development and AI automation.",
+      title: "Videographer & Video Editor (Ioannina) · Careers · Thynk Digital Agency",
+      description: "Thynk Digital Agency is hiring a Videographer & Video Editor in Ioannina, Greece: shoots at clients' locations and short-form editing for social media and ads. We also accept applications in performance marketing, social media, design, video editing, web development and AI automation.",
     }),
   component: () => <CleanPage path="/careers" />,
 });

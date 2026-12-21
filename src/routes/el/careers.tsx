@@ -9,8 +9,8 @@ export const Route = createFileRoute("/el/careers")({
     seoHead({
       path: "/careers",
       lang: "el",
-      title: "Καριέρα · Thynk Digital Agency",
-      description: "Δουλέψτε με τη Thynk Digital Agency στα Ιωάννινα. Δεχόμαστε αιτήσεις συνεργασίας για performance marketing, social media, design, video editing, web development και AI αυτοματισμούς.",
+      title: "Videographer & Video Editor (Ιωάννινα) · Καριέρα · Thynk Digital Agency",
+      description: "Η Thynk Digital Agency αναζητά Videographer & Video Editor στα Ιωάννινα: γυρίσματα στους πελάτες και μοντάζ short-form βίντεο για social media και διαφημίσεις. Δεχόμαστε επίσης αιτήσεις συνεργασίας για performance marketing, social media, design, video editing, web development και AI αυτοματισμούς.",
     }),
   component: () => <CleanPage path="/careers" lang="el" />,
 });

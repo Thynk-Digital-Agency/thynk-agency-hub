@@ -323,7 +323,8 @@ export function CareersPage() {
             <p className="t14-cr-role-meta">{r.meta}</p>
           </div>
           <div className="t14-cr-role-r">
-            <p>{r.text}</p>
+            {/* 21/12 (Mike): the intro can run to more than one paragraph (blank line = new paragraph) */}
+            {r.text.split("\n\n").map((t) => <p key={t}>{t}</p>)}
             <button type="button" className="t14-pill lg" onClick={applyForRole}>{r.button}</button>
           </div>
           <div className="t14-cr-role-lists">
