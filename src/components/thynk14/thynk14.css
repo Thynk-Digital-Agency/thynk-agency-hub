@@ -7390,6 +7390,19 @@
 .t14 .t14-wall-next .t14-pill:hover {
   background: var(--paper);
 }
+/* 23/12/2026: when the client tiles fill their rows, the audit call would sit alone in a new one: it takes the whole row */
+@media (min-width: 1081px) {
+  .t14-wall > .t14-wall-next:nth-child(4n + 1) {
+    grid-column: 1 / -1;
+    min-height: 200px;
+  }
+}
+@media (min-width: 561px) and (max-width: 1080px) {
+  .t14-wall > .t14-wall-next:nth-child(2n + 1) {
+    grid-column: 1 / -1;
+    min-height: 200px;
+  }
+}
 @media (max-width: 1080px) {
   .t14-wall {
     grid-template-columns: repeat(2, minmax(0, 1fr));

@@ -502,6 +502,46 @@ export const caseStudies: CaseStudy[] = [
     },
   },
   {
+    // 23/12/2026 (Mike): the practice of Αλέξιος Θ. Μπούμπας. The logo is the symbol from the header of boumpas.gr, which we built (live 17/12).
+    // No «Dr.» until the doctor confirms the doctorate. Medical ethics code: no superlatives or comparisons, and always «ιατρείο», never «κλινική».
+    slug: "boumpas-gastro",
+    status: "ongoing",
+    since: "2026",
+    published: true,
+    url: "https://boumpas.gr",
+    domain: "boumpas.gr",
+    logos: [{ src: "/clients/boumpas-gastro.png", alt: "Αλέξιος Θ. Μπούμπας, Γαστρεντερολόγος – Ηπατολόγος", ratio: 0.708 }],
+    theme: { bg: "#1f4d4b", fg: "#ffffff", logo: "#aad2d1", accent: "#aad2d1" },
+    en: {
+      client: "Alexios Th. Boumpas",
+      sector: "Gastroenterology & hepatology practice",
+      location: "Ioannina",
+      area: "Ioannina",
+      cardLine: "A new website and local visibility for the practice of Alexios Th. Boumpas in Ioannina.",
+      tags: ["Web Design", "Content Creation", "Local SEO"],
+      context:
+        "Alexios Th. Boumpas is a gastroenterologist and hepatologist who has practised in Ioannina since 2014. In 2026 his practice moved to a new space in the Medica building, where consultations and endoscopies take place under one roof.",
+      brief:
+        "A new space needed an online presence to match: patients should quickly find who the doctor is, which examinations he performs, how to get there and which number to call for an appointment.",
+      work:
+        "We designed and built the practice's new website, with real photographs of the doctor and the space and a phone call as the main way to book. We are now working on its local visibility, so that Google and the online directories all show the same, correct details.",
+    },
+    el: {
+      client: "Αλέξιος Θ. Μπούμπας",
+      sector: "Γαστρεντερολογικό & ηπατολογικό ιατρείο",
+      location: "Ιωάννινα",
+      area: "Ιωάννινα",
+      cardLine: "Νέο website και τοπική ορατότητα για το ιατρείο του Αλέξιου Θ. Μπούμπα στα Ιωάννινα.",
+      tags: ["Web Design", "Content Creation", "Local SEO"],
+      context:
+        "Ο Αλέξιος Θ. Μπούμπας είναι γαστρεντερολόγος – ηπατολόγος και ασκεί την ειδικότητα στα Ιωάννινα από το 2014. Το 2026 το ιατρείο μεταφέρθηκε σε νέο χώρο, στο Κτίριο Medica, όπου η εξέταση και οι ενδοσκοπήσεις γίνονται στο ίδιο σημείο.",
+      brief:
+        "Ο νέος χώρος χρειαζόταν και αντίστοιχη παρουσία στο διαδίκτυο: ο ασθενής να βρίσκει γρήγορα ποιος είναι ο γιατρός, ποιες εξετάσεις κάνει, πώς θα πάει στο ιατρείο και σε ποιο τηλέφωνο θα κλείσει ραντεβού.",
+      work:
+        "Σχεδιάσαμε και κατασκευάσαμε το νέο website του ιατρείου, με πραγματικές φωτογραφίες του γιατρού και του χώρου και με το τηλέφωνο ως βασικό τρόπο για ραντεβού. Τώρα δουλεύουμε την τοπική του ορατότητα, ώστε η Google και οι κατάλογοι να δείχνουν παντού τα ίδια, σωστά στοιχεία.",
+    },
+  },
+  {
     // 12/11/2026 (Mike): added as a Thynk collaboration. Scope (Mike, 12/11): the strategy behind the marketing (incl.
     // content direction), advertising and the new website. NOT ours: shooting, editing, social media management (other people) (design + UX; hosting/platform stay with WEBST).
     slug: "kalliopi-taxidou",
