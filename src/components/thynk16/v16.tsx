@@ -317,23 +317,14 @@ function TalkSection() {
   );
 }
 
-/**
- * The three brands shown on the home page (03/12/2026, Mike): Manager of the Year, Imperator, θamõn, in this order.
- * Same three on phones, stacked one under the other (no swipe row). The rest live on /work.
- */
-const HOME_CLIENTS = ["manager-of-the-year", "imperator-winery", "thamon"];
-const homeCases = HOME_CLIENTS.map((slug) => publishedCases.find((c) => c.slug === slug)).filter(
-  (c): c is (typeof publishedCases)[number] => Boolean(c),
-);
-
-/** clients as cards: the three home brands, 3-up on desktop, stacked on phones */
+/** the brands on the home page: every published one, in the /work order (25/12/2026; replaces the three of 03/12). Compact cards, 5 across on desktop, 2 on phones, last row centred */
 function ClientCards() {
   const { t, lang } = useV16();
   const tilt = useTilt();
   return (
     <>
-      <ul className="t16-cards" aria-label={t.home.clientsTitle}>
-        {homeCases.map((cs) => {
+      <ul className="t16-cards t16-cards-all" aria-label={t.home.clientsAria}>
+        {publishedCases.map((cs) => {
           const x = caseText(cs, lang);
           const logo = cs.logos?.[0];
           return (
@@ -344,7 +335,7 @@ function ClientCards() {
                     {logo ? <Logo l={logo} decorative /> : cs.wordmark ? <Wordmark wm={cs.wordmark} /> : <b>{x.client}</b>}
                   </span>
                   <strong>{x.client}</strong>
-                  <span className="t16-card-meta">{x.sector} · {x.area}</span>
+                  <span className="t16-card-meta">{x.area}</span>
                 </span>
               </CaseLink>
             </li>
@@ -436,7 +427,7 @@ export function Home16() {
 
       <section className="t16-wrap t16-sec" id="work">
         <div className="t16-sec-h t16-rv">
-          <h2 className="t16-h2">{h.clientsTitle}</h2>
+          <h2 className="t16-h2" lang="en">{h.clientsTitle[0]} <Mk>{h.clientsTitle[1]}</Mk> {h.clientsTitle[2]}</h2>
           <Link className="t16-ghost" to={href(v14Routes.work)}>{h.allClients}</Link>
         </div>
         <ClientCards />

@@ -31,7 +31,7 @@ Languages: Greek (default, under /el) and English.
 - [Home (Greek)](https://thynkagency.gr/el)
 - [Services](https://thynkagency.gr/el/services)
 - [AI Audit](https://thynkagency.gr/el/audit)
-- [Clients](https://thynkagency.gr/el/work)
+- [Brands](https://thynkagency.gr/el/work)
 - [About](https://thynkagency.gr/el/about)
 - [Contact](https://thynkagency.gr/el/contact)
 - [Press](https://thynkagency.gr/el/press)

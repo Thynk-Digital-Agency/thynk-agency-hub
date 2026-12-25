@@ -14,7 +14,7 @@ export const Route = createFileRoute("/work/$slug")({
     const t = getCase(params.slug)?.en;
     if (!t) return {};
     // 26/11/2026 (SEO): canonical + hreflang; the case pages are now in the sitemap (routes/sitemap[.]xml.ts)
-    return seoHead({ path: `/work/${params.slug}`, lang: "en", title: `${t.client} · Clients · Thynk Digital Agency`, description: t.cardLine });
+    return seoHead({ path: `/work/${params.slug}`, lang: "en", title: `${t.client} · Brands · Thynk Digital Agency`, description: t.cardLine });
   },
   component: CaseRoute,
 });

@@ -23,7 +23,7 @@ export const el: Copy = {
   },
   menu: [
     { to: v14Menu[0].to, label: "Υπηρεσίες" },
-    { to: v14Menu[1].to, label: "Πελάτες" },
+    { to: v14Menu[1].to, label: "Brands" },
     { to: v14Menu[2].to, label: "Ποιοι είμαστε" },
     { to: v14Menu[3].to, label: "Επικοινωνία" },
   ],
@@ -32,7 +32,7 @@ export const el: Copy = {
     solutions: "Όλες οι λύσεις →",
     audit: "Η διαδικασία του audit →",
     team: "Ποιοι είμαστε →",
-    work: "Όλοι οι πελάτες →",
+    work: "Όλα τα brands →",
   },
   hero: {
     lead: "Το μέλλον της",
@@ -225,8 +225,8 @@ export const el: Copy = {
       lead: "Αυτοματισμοί που δουλεύουν δίπλα στην ομάδα σας, σχεδιασμένοι και υλοποιημένοι από τη Thynk.",
     },
     work: {
-      label: "Πελάτες",
-      title: "Clients",
+      label: "Brands",
+      title: "Brands",
       lead: "Από έναν θεσμό βράβευσης στελεχών με 20 χρόνια ιστορίας μέχρι ένα μοναστηριακό οινοποιείο στην Πίνδο: διαφορετικοί κόσμοι, ένας τρόπος δουλειάς. Κάθε συνεργασία εδώ περνά μέσα από τη Thynk: στρατηγική, περιεχόμενο, καμπάνιες και τα συστήματα πίσω από αυτά.",
     },
     audit: {
@@ -504,9 +504,9 @@ export const el: Copy = {
   work: {
     title: "Brands we Thynk with.",
     titleGrey: "Thynk it. Build it. Run it.",
-    homeLabel: "Πελάτες",
+    homeLabel: "Brands",
     view: "Δείτε το έργο",
-    back: "← Όλοι οι πελάτες",
+    back: "← Όλα τα brands",
     next: "Επόμενο έργο",
     visit: "Επίσκεψη",
     labels: {

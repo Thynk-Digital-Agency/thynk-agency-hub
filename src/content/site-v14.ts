@@ -250,7 +250,7 @@ export const v14Routes = {
 // 26/11 (Mike, v16): four pages. Solutions now live inside Services; the audit is the AI Audit under Services.
 export const v14Menu = [
   { to: v14Routes.services, label: "Services" },
-  { to: v14Routes.work, label: "Clients" },
+  { to: v14Routes.work, label: "Brands" },
   { to: v14Routes.about, label: "About" },
   { to: v14Routes.contact, label: "Contact" },
 ] as const;
@@ -260,7 +260,7 @@ export const v14More = {
   solutions: "All solutions →",
   audit: "How the audit works →",
   team: "About →",
-  work: "All clients →",
+  work: "All brands →",
 };
 
 export const v14PageHeads = {
@@ -275,8 +275,8 @@ export const v14PageHeads = {
     lead: "Automation that works alongside your team, designed and built by Thynk.",
   },
   work: {
-    label: "Clients",
-    title: "Clients",
+    label: "Brands",
+    title: "Brands",
     lead: "From a 20-year business award institution to a monastic winery in the Pindus mountains: different worlds, one way of working. Every account below runs through Thynk: strategy, content, campaigns and the systems behind them.",
   },
   audit: {
@@ -564,9 +564,9 @@ export const v14AboutPage = {
 export const v14Work = {
   title: "Brands we Thynk with.",
   titleGrey: "Thynk it. Build it. Run it.",
-  homeLabel: "Clients",
+  homeLabel: "Brands",
   view: "View the case",
-  back: "← All clients",
+  back: "← All brands",
   next: "Next case",
   visit: "Visit",
   labels: {
