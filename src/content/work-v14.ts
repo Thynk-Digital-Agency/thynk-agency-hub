@@ -542,6 +542,47 @@ export const caseStudies: CaseStudy[] = [
     },
   },
   {
+    // 25/12/2026: NORDE, coffee, wine, beer and spirits merchant in Ioannina. Scope shown: social media, content, performance.
+    // The new website is NOT mentioned until it is live; then add «Web Design» and link to it. Until then the link is its Instagram.
+    // Logo: the mark on nordeonlinestore.com as a one-colour mask (a redesign has been proposed: swap the file if it goes ahead).
+    slug: "norde",
+    status: "ongoing",
+    since: "2026",
+    published: true,
+    url: "https://www.instagram.com/nordeepirus/",
+    domain: "@nordeepirus",
+    logos: [{ src: "/clients/norde.png", alt: "NORDE", ratio: 1.134 }],
+    theme: { bg: "#0b4a70", fg: "#ffffff", logo: "#ffffff", accent: "#8bc5df" },
+    en: {
+      client: "NORDE",
+      sector: "Coffee, wine, beer & spirits, wholesale and retail",
+      location: "Ioannina, Epirus",
+      area: "Ioannina",
+      cardLine: "Social media, content and ads for a coffee and drinks merchant in Ioannina.",
+      tags: ["Social Media Management", "Content Creation", "Performance Marketing"],
+      context:
+        "NORDE was founded in Ioannina in 2006 by Vangelis Tsoutsinos and Giorgos Vakalis. It supplies businesses and private customers with coffee, tea, wine, beer and spirits, along with coffee machines and equipment.",
+      brief:
+        "Show the knowledge and the producers behind the products, and help more cafés, restaurants and hotels in Epirus get to know NORDE and get in touch.",
+      work:
+        "We run its social media, produce its photo and video content and run its advertising, aimed at new partnerships with hospitality businesses.",
+    },
+    el: {
+      client: "NORDE",
+      sector: "Καφές, κρασί, μπύρα & ποτά, χονδρική και λιανική",
+      location: "Ιωάννινα, Ήπειρος",
+      area: "Ιωάννινα",
+      cardLine: "Social media, περιεχόμενο και διαφήμιση για μια εταιρεία καφέ και ποτών στα Ιωάννινα.",
+      tags: ["Social Media Management", "Content Creation", "Performance Marketing"],
+      context:
+        "Η NORDE ιδρύθηκε στα Ιωάννινα το 2006 από τον Βαγγέλη Τσούτσινο και τον Γιώργο Βακάλη. Προμηθεύει επιχειρήσεις και ιδιώτες με καφέ, τσάι, κρασί, μπύρα και αποστάγματα, αλλά και με μηχανές καφέ και εξοπλισμό.",
+      brief:
+        "Να φανούν η γνώση και οι παραγωγοί πίσω από τα προϊόντα, και περισσότερα καφέ, εστιατόρια και ξενοδοχεία της Ηπείρου να γνωρίσουν τη NORDE και να επικοινωνήσουν μαζί της.",
+      work:
+        "Τρέχουμε τα social media της, παράγουμε το φωτογραφικό και video περιεχόμενό της και τρέχουμε τη διαφήμισή της, με στόχο νέες συνεργασίες με επιχειρήσεις εστίασης και φιλοξενίας.",
+    },
+  },
+  {
     // 12/11/2026 (Mike): added as a Thynk collaboration. Scope (Mike, 12/11): the strategy behind the marketing (incl.
     // content direction), advertising and the new website. NOT ours: shooting, editing, social media management (other people) (design + UX; hosting/platform stay with WEBST).
     slug: "kalliopi-taxidou",

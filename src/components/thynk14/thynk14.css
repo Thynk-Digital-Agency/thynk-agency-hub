@@ -7396,6 +7396,13 @@
     grid-column: 1 / -1;
     min-height: 200px;
   }
+  /* 25/12/2026: and it fills whatever is left of a half-full row */
+  .t14-wall > .t14-wall-next:nth-child(4n + 2) {
+    grid-column: span 3;
+  }
+  .t14-wall > .t14-wall-next:nth-child(4n + 3) {
+    grid-column: span 2;
+  }
 }
 @media (min-width: 561px) and (max-width: 1080px) {
   .t14-wall > .t14-wall-next:nth-child(2n + 1) {
